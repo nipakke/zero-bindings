@@ -44,16 +44,16 @@
     "lint": "vp lint"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
-    "@oxlint/plugins": "1.83.0",
+    "@changesets/cli": "3.1.0",
+    "@oxlint/plugins": "1.95.0",
     "@rocicorp/zero": "~1.11.0",
     "@sveltejs/vite-plugin-svelte": "^7.1.2",
-    "jsdom": "^30.0.1",
+    "jsdom": "^31.0.1",
     "nuxt": "^4.0.0",
     "svelte": "^5.57.0",
     "typescript": "~7.0.2",
     "vite": "npm:@voidzero-dev/vite-plus-core@0.3.2",
-    "vite-plus": "0.3.2",
+    "vite-plus": "1.8.0",
     "vue": "^3.5.41",
     "wrangler": "^4.133.0",
     "zero-1.11": "npm:@rocicorp/zero@1.11.0"
